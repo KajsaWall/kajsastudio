@@ -1,9 +1,12 @@
-Helanova – experimentellt webbpaket med diskreta accenter
+HELANOVA – PRISER OCH BOKNING
 
-Öppna index.html. Personal leder till personal.html. Ladda upp index.html, personal.html och hela assets-mappen tillsammans. Paketet kan läggas i en separat testmapp för jämförelse.
+Packa upp allt och öppna behandlingar.html.
+Separat variant baserad på versionen med egna behandlingssidor; tidigare alternativ är kvar.
 
-Guld #B9AA80 används i små linjer, menymarkeringar samt runt porträttet i personalslidern. Den valda terapeuten får samma markering oavsett person. Den rosa nyansen #DDD5E1 används som en tunn avdelare i sidfoten och som en utspädd hover- och fokusfärg på behandlingstaggar och namngenvägar. Facebook och Instagram följer footerns textfärg. Kontaktrutan är fortsatt salviagrön.
+Ny prislista med ordinarie pris samt klippkort 5/10 gånger och 10 procent rabatt. Alla belopp från det lämnade underlaget.
 
-Profilerna animeras inte längre in vid scrollning. Sidans ankarlänkar använder direkt scrollning. Mjuka hovereffekter och övergången när du väljer en annan terapeut finns kvar. Mobilsliden loopar fortfarande och de inaktiva korten är mindre och nedtonade.
+Bokning: Den riktiga HLTHY-sidan laddas automatiskt och visas alltid i en iframe på behandlingssidan. Inga bokningar skapas av förhandsgranskningen. Direktlänk till HLTHY finns alltid som alternativ. Bokningsknappar på behandlingssidorna leder till den nya sektionen.
 
-Alla persontexter, bilder, den slumpade ordningen, gemensam meny, footer och designer-credit finns kvar.
+Kontrollera hela bokningsflödet på den riktiga domänen vid införande, inklusive eventuell inloggning/betalning och mobil. Inga kontouppgifter eller testbokningar har skickats in. HLTHY-koden och webbplatsens regler kan förändras; kontakta HLTHY för deras rekommenderade integrationskod om det inbäddade flödet inte fungerar i aktuell miljö.
+
+Paketet är en fristående förhandsgranskning, inte ett WordPress-tema. Länkar, bildadresser och noindex behöver anpassas vid införande.
