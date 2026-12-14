@@ -2850,3 +2850,19 @@
 @media(prefers-reduced-motion:reduce){
 #helanova-header-soft .brand,#helanova-header-soft .book,.hn-design .hn-footer-grid a{transition:none!important;transform:none!important}
 }
+
+/* Gemensam kontaktavslutning – alternativ till bokningsbilden. */
+.hn-design .hn-help-bridge{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#e1eadd 0%,#f0f2eb 52%,#e6deeb 100%);color:#344454;padding:49px 48px 47px;border:1px solid #d5ddd2;border-radius:14px;box-shadow:0 18px 45px #211b2515;text-align:center}
+.hn-design .hn-help-bridge .hn-label{color:#52645b;margin-bottom:19px}
+.hn-design .hn-help-bridge .hn-label::before{margin-inline:auto}
+.hn-design .hn-help-bridge h2{font-size:clamp(39px,4.5vw,56px);line-height:1.08;letter-spacing:-.04em}
+.hn-design .hn-help-bridge h2 em{color:#667b69;font-weight:400}
+.hn-design .hn-help-bridge p{max-width:460px;margin:20px auto 25px;color:#52616b;font-size:16px;line-height:1.75}
+.hn-design .hn-help-actions{display:flex;justify-content:center;align-items:center;gap:27px}
+.hn-design .hn-help-bridge .hn-btn{background:#66788e;color:#fff;border-color:#66788e;gap:25px}
+.hn-design .hn-help-bridge .hn-btn:hover{background:#344454;border-color:#344454}
+.hn-design .hn-help-team{font-size:14px;color:#42596e;text-decoration:underline;text-decoration-color:#b9aa80;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center;gap:12px}
+.hn-design .hn-help-team:hover{color:#344454;text-decoration-color:#344454}
+@media(max-width:600px){.hn-design .hn-help-bridge{padding:32px 21px 30px;border-radius:10px}.hn-design .hn-help-bridge h2{font-size:40px}.hn-design .hn-help-bridge p{font-size:15px;margin:17px auto 21px}.hn-design .hn-help-actions{flex-direction:column;gap:14px}.hn-design .hn-help-team{font-size:13px}}
+
+.hn-design .hn-help-arrow{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;flex-shrink:0}
